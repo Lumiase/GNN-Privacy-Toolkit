@@ -69,15 +69,7 @@
 | --- | --- |
 | [datasets/](datasets/) | 基准数据集说明、加载与划分脚本 |
 | [models/](models/) | GCN、GAT、GraphSAGE 等基准模型 |
-| [privacy/representation/](privacy/representation/) | 图数据隐私表示 |
 | [privacy/training/](privacy/training/) | 模型隐私训练与联邦协作 |
-| [privacy/inference/](privacy/inference/) | 隐私推理与安全计算 |
-| [tasks/](tasks/) | 节点分类、链接预测、图聚类 |
-| [evaluation/privacy/](evaluation/privacy/) | 隐私风险和图结构效用评估 |
-| [evaluation/performance/](evaluation/performance/) | 模型性能、通信与计算开销评估 |
-| [configs/](configs/) | 模型、任务和隐私参数配置 |
-| [examples/](examples/) | 实验示例和复现说明 |
-| [tests/](tests/) | 算法与指标测试 |
 
 ## 发布计划
 
